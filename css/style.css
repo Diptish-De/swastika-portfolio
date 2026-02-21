@@ -54,7 +54,6 @@
 }
 
 html {
-  scroll-behavior: smooth;
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -300,6 +299,8 @@ select {
   height: 100%;
   object-fit: cover;
   filter: brightness(0.3) contrast(1.1);
+  animation: kenBurns 25s ease-in-out infinite alternate;
+  will-change: transform;
 }
 
 .hero__overlay {
@@ -1458,6 +1459,225 @@ select {
   color: #fff;
 }
 
+/* --- Ken Burns --- */
+@keyframes kenBurns {
+  0% {
+    transform: scale(1.05) translate(0, 0);
+  }
+
+  100% {
+    transform: scale(1.15) translate(-1.5%, -1%);
+  }
+}
+
+/* --- Marquee Ticker --- */
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+  z-index: 1;
+}
+
+.marquee__track {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5rem;
+  animation: marqueeScroll 35s linear infinite;
+  will-change: transform;
+}
+
+.marquee__track span {
+  font-family: var(--font-heading);
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.marquee__dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent-gold);
+  border-radius: 50%;
+  flex-shrink: 0;
+  opacity: 0.6;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* --- Image Reveal (Gold Wipe) --- */
+.reveal-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.reveal-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--accent-gold);
+  transform: scaleX(1);
+  transform-origin: right;
+  transition: transform 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+  z-index: 2;
+}
+
+.reveal-image.visible::after {
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+/* --- Horizontal Scroll Showcase --- */
+.horizontal-showcase {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.horizontal-showcase__inner {
+  padding: var(--space-xl) 0 var(--space-xl) var(--space-lg);
+}
+
+.horizontal-showcase__header {
+  margin-bottom: var(--space-lg);
+}
+
+.horizontal-showcase__track {
+  display: flex;
+  gap: var(--space-md);
+  width: max-content;
+  will-change: transform;
+  padding-right: var(--space-lg);
+}
+
+.horizontal-showcase__card {
+  flex-shrink: 0;
+  width: 500px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  transition: border-color var(--transition-smooth);
+}
+
+.horizontal-showcase__card:hover {
+  border-color: var(--accent-gold);
+}
+
+.horizontal-showcase__card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  filter: grayscale(40%) brightness(0.8);
+  transition: filter var(--transition-slow), transform var(--transition-slow);
+}
+
+.horizontal-showcase__card:hover img {
+  filter: grayscale(0%) brightness(0.9);
+  transform: scale(1.03);
+}
+
+.horizontal-showcase__card-info {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.horizontal-showcase__card-name {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.horizontal-showcase__card-type {
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 0.3rem;
+}
+
+.horizontal-showcase__card-year {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+/* --- Awards / Press Section --- */
+.awards {
+  text-align: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.awards__grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-xl);
+  flex-wrap: wrap;
+  padding: var(--space-md) 0;
+}
+
+.award-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  opacity: 0.4;
+  transition: opacity var(--transition-smooth);
+}
+
+.award-item:hover {
+  opacity: 1;
+}
+
+.award-item__logo {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  color: var(--text-primary);
+  border: 1px solid var(--border-medium);
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: border-color var(--transition-smooth), color var(--transition-smooth);
+}
+
+.award-item:hover .award-item__logo {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.award-item__name {
+  font-size: 0.55rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  max-width: 100px;
+  line-height: 1.4;
+}
+
 /* --- Responsive --- */
 @media (max-width: 1024px) {
   .section {
@@ -1479,6 +1699,18 @@ select {
 
   .portfolio-grid {
     columns: 2;
+  }
+
+  .horizontal-showcase__card {
+    width: 400px;
+  }
+
+  .horizontal-showcase__card img {
+    height: 280px;
+  }
+
+  .awards__grid {
+    gap: var(--space-lg);
   }
 }
 
@@ -1544,6 +1776,32 @@ select {
 
   .portfolio-grid {
     columns: 1;
+  }
+
+  .horizontal-showcase__card {
+    width: 300px;
+  }
+
+  .horizontal-showcase__card img {
+    height: 220px;
+  }
+
+  .horizontal-showcase__inner {
+    padding: var(--space-lg) 0 var(--space-lg) var(--space-md);
+  }
+
+  .awards__grid {
+    gap: var(--space-md);
+  }
+
+  .award-item__logo {
+    width: 60px;
+    height: 60px;
+    font-size: 1.3rem;
+  }
+
+  .marquee__track span {
+    font-size: 0.85rem;
   }
 
   /* Disable custom cursor on touch devices */

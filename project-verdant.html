@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdant Pavilion — Swastika Bhattacharyya</title>
+    <meta name="description"
+        content="Verdant Pavilion is an ecological pavilion project by Swastika Bhattacharyya in Colombo, Sri Lanka.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Verdant Pavilion — Swastika Bhattacharyya">
+    <meta property="og:description" content="An ecological pavilion blending architecture with tropical nature.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230a0a0a' width='100' height='100' rx='12'/><text x='50' y='68' font-family='serif' font-size='52' fill='%23c9a96e' text-anchor='middle'>SB</text></svg>">
+
+    <!-- Font Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <svg class="preloader__logo" viewBox="0 0 120 120">
+            <path d="M60 8 L112 60 L60 112 L8 60 Z" stroke-opacity="0.25" stroke-linecap="round"
+                stroke-linejoin="round" />
+            <path d="M60 22 A38 38 0 1 1 60 98 A38 38 0 1 1 60 22" stroke-opacity="0.15" stroke-linecap="round" />
+            <path
+                d="M52 42 C52 42 58 38 62 38 C68 38 72 41 72 46 C72 52 64 54 58 56 C52 58 44 60 44 68 C44 74 49 78 56 78 C60 78 65 76 65 76"
+                stroke-linecap="round" stroke-linejoin="round" />
+            <path
+                d="M71 42 L71 78 M71 42 L82 42 C90 42 92 48 87 52 C85 54 82 54 82 54 M71 55 L83 55 C92 55 93 62 88 66 C86 68 82 69 80 70 L71 78"
+                stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M60 2 L60 6 M60 114 L60 118 M2 60 L6 60 M114 60 L118 60" stroke-opacity="0.3"
+                stroke-linecap="round" />
+            <path d="M36 34 L38 36 M82 34 L84 36 M36 86 L38 84 M82 86 L84 84" stroke-opacity="0.2"
+                stroke-linecap="round" />
+        </svg>
+        <p class="preloader__text">Swastika Bhattacharyya</p>
+        <div class="preloader__bar"></div>
+    </div>
+
+    <div class="noise-overlay"></div>
+
+    <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </svg>
+    </button>
+
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+    <div class="blueprint-grid"></div>
+    <div class="page-transition"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="index.html" class="nav__brand">Swastika <span>B.</span></a>
+        <ul class="nav__links">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="portfolio.html" class="nav__link active">Portfolio</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="nav__mobile-menu">
+        <a href="index.html" class="nav__mobile-link">Home</a>
+        <a href="about.html" class="nav__mobile-link">About</a>
+        <a href="portfolio.html" class="nav__mobile-link">Portfolio</a>
+        <a href="contact.html" class="nav__mobile-link">Contact</a>
+    </div>
+
+    <!-- Project Hero -->
+    <section class="hero hero--small">
+        <div class="hero__bg">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80" alt="Verdant Pavilion"
+                loading="eager">
+        </div>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <p class="hero__tag">Ecological • 2023</p>
+            <h1 class="hero__title">Verdant<br>Pavilion</h1>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="section section--padded">
+        <div class="about-preview">
+            <div class="about-preview__text reveal-left">
+                <p class="section__label">Overview</p>
+                <h2 class="section__title">Tropical Symbiosis</h2>
+                <div class="section__divider" style="margin: 2rem 0"></div>
+                <p>Designed as a temporary installation for the Colombo Design Biennale, the Verdant Pavilion explores
+                    the potential of low-carbon, bioclimatic architecture in tropical climates.</p>
+                <p>The structure is composed of locally sourced bamboo and reclaimed timber, providing a permeable skin
+                    that allows natural ventilation while shielding occupants from the intense tropical sun and seasonal
+                    rains.</p>
+            </div>
+            <div class="about-preview__image-wrap reveal-right">
+                <div class="reveal-image">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"
+                        alt="Pavilion Structure" class="about-preview__image" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="stats reveal">
+            <div class="stat">
+                <div class="stat__number" style="font-size: 1.5rem; color: var(--text-secondary)">Location</div>
+                <div class="stat__label">Colombo, Sri Lanka</div>
+            </div>
+            <div class="stat">
+                <div class="stat__number" style="font-size: 1.5rem; color: var(--text-secondary)">Area</div>
+                <div class="stat__label">800 sq. ft.</div>
+            </div>
+            <div class="stat">
+                <div class="stat__number" style="font-size: 1.5rem; color: var(--text-secondary)">Status</div>
+                <div class="stat__label">Decommissioned</div>
+            </div>
+            <div class="stat">
+                <div class="stat__number" style="font-size: 1.5rem; color: var(--text-secondary)">Year</div>
+                <div class="stat__label">2023</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section--padded">
+        <div class="section__header reveal">
+            <p class="section__label">Gallery</p>
+            <h2 class="section__title">Ecological Dialogue</h2>
+            <div class="section__divider"></div>
+        </div>
+        <div class="portfolio-grid">
+            <div class="project-card reveal">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Bamboo Joinery"
+                    class="project-card__image" loading="lazy">
+            </div>
+            <div class="project-card reveal">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Rain Screen"
+                    class="project-card__image" loading="lazy">
+            </div>
+            <div class="project-card reveal">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Night View"
+                    class="project-card__image" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Project Navigation -->
+    <section class="section" style="padding: var(--space-xl) 0; border-top: 1px solid var(--border-subtle);">
+        <div style="text-align: center;">
+            <p class="section__label">Next Project</p>
+            <a href="project-horizon.html" class="nav__mobile-link" style="display: block; margin-top: 1rem;">The
+                Horizon House →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div>
+                <div class="footer__brand">Swastika <span>Bhattacharyya</span></div>
+                <p class="footer__desc">Creating meaningful spaces through thoughtful architecture and design.</p>
+            </div>
+            <div>
+                <h4 class="footer__heading">Navigation</h4>
+                <ul class="footer__list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer__heading">Connect</h4>
+                <ul class="footer__list">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Behance</a></li>
+                    <li><a href="mailto:hello@swastikab.com">Email</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <span>&copy; 2026 Swastika Bhattacharyya. All rights reserved.</span>
+            <span>Designed with intention.</span>
+        </div>
+    </footer>
+
+    <!-- Premium Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

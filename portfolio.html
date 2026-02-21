@@ -7,6 +7,20 @@
     <title>Portfolio — Swastika Bhattacharyya</title>
     <meta name="description"
         content="Explore the architectural portfolio of Swastika Bhattacharyya — residential, cultural, commercial and landscape projects.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Portfolio — Swastika Bhattacharyya">
+    <meta property="og:description" content="Explore residential, cultural, commercial and landscape projects.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230a0a0a' width='100' height='100' rx='12'/><text x='50' y='68' font-family='serif' font-size='52' fill='%23c9a96e' text-anchor='middle'>SB</text></svg>">
+
+    <!-- Font Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -101,9 +115,10 @@
         <div class="portfolio-grid">
 
             <!-- 1 -->
-            <div class="project-card reveal" data-category="residential" style="transition-delay:0.1s">
+            <a href="project-horizon.html" class="project-card reveal" data-category="residential"
+                style="transition-delay:0.1s">
                 <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
-                    alt="The Horizon House" class="project-card__image">
+                    alt="The Horizon House" class="project-card__image" loading="lazy">
                 <div class="project-card__overlay">
                     <span class="project-card__type">Residential</span>
                     <h3 class="project-card__name">The Horizon House</h3>
@@ -115,12 +130,13 @@
                         <polyline points="7 7 17 7 17 17" />
                     </svg>
                 </div>
-            </div>
+            </a>
 
             <!-- 2 -->
-            <div class="project-card reveal" data-category="cultural" style="transition-delay:0.15s">
+            <a href="project-azure.html" class="project-card reveal" data-category="cultural"
+                style="transition-delay:0.15s">
                 <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800&q=80"
-                    alt="Azure Cultural Center" class="project-card__image">
+                    alt="Azure Cultural Center" class="project-card__image" loading="lazy">
                 <div class="project-card__overlay">
                     <span class="project-card__type">Cultural</span>
                     <h3 class="project-card__name">Azure Cultural Center</h3>
@@ -132,12 +148,13 @@
                         <polyline points="7 7 17 7 17 17" />
                     </svg>
                 </div>
-            </div>
+            </a>
 
             <!-- 3 -->
-            <div class="project-card reveal" data-category="landscape" style="transition-delay:0.2s">
+            <a href="project-verdant.html" class="project-card reveal" data-category="landscape"
+                style="transition-delay:0.2s">
                 <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"
-                    alt="Verdant Pavilion" class="project-card__image">
+                    alt="Verdant Pavilion" class="project-card__image" loading="lazy">
                 <div class="project-card__overlay">
                     <span class="project-card__type">Landscape / Pavilion</span>
                     <h3 class="project-card__name">Verdant Pavilion</h3>
@@ -149,12 +166,12 @@
                         <polyline points="7 7 17 7 17 17" />
                     </svg>
                 </div>
-            </div>
+            </a>
 
             <!-- 4 -->
             <div class="project-card reveal" data-category="commercial" style="transition-delay:0.25s">
                 <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="The Prism Tower"
-                    class="project-card__image">
+                    class="project-card__image" loading="lazy">
                 <div class="project-card__overlay">
                     <span class="project-card__type">Commercial</span>
                     <h3 class="project-card__name">The Prism Tower</h3>
@@ -188,7 +205,7 @@
             <!-- 6 -->
             <div class="project-card reveal" data-category="cultural" style="transition-delay:0.35s">
                 <img src="https://images.unsplash.com/photo-1555443805-658637491dd4?w=800&q=80" alt="Silk Route Museum"
-                    class="project-card__image">
+                    class="project-card__image" loading="lazy">
                 <div class="project-card__overlay">
                     <span class="project-card__type">Cultural</span>
                     <h3 class="project-card__name">Silk Route Museum</h3>
@@ -205,7 +222,7 @@
             <!-- 7 -->
             <div class="project-card reveal" data-category="residential" style="transition-delay:0.4s">
                 <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80" alt="Cliffside Villa"
-                    class="project-card__image">
+                    class="project-card__image" loading="lazy">
                 <div class="project-card__overlay">
                     <span class="project-card__type">Residential</span>
                     <h3 class="project-card__name">Cliffside Villa</h3>
@@ -297,6 +314,11 @@
         </div>
     </footer>
 
+    <!-- Premium Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js"></script>
     <script src="js/main.js"></script>
 </body>
 
